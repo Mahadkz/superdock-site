@@ -2,6 +2,15 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
         <item>
+            <title>1.0.7</title>
+            <pubDate>Tue, 17 Nov 2026 15:42:36 +0000</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <link>https://superdock.app/Superdock-1.0.7.dmg</link>
+            <enclosure url="https://superdock.app/Superdock-1.0.7.dmg" sparkle:edSignature="MYU6XkU98VloCno6WrrOvJ/0pqcoAEfPUEwFrwEozL6/kIjxttq3+/94tveSzT0WWDqyGuK7hQ7G29TkFaK2Aw==" length="2623519" type="application/octet-stream" />
+        </item>
+        <item>
             <title>1.0.5</title>
             <pubDate>Mon, 21 Sep 2026 22:39:21 +0000</pubDate>
             <sparkle:version>6</sparkle:version>
