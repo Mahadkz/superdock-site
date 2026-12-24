@@ -1,6 +1,6 @@
 # Download Superdock
 
-Current version: 1.1.0 for macOS 14 or later on Apple silicon (M1 or newer). Direct download: https://superdock.app/Superdock-1.1.0.dmg (signed with an Apple Developer ID and notarized; opens with a double-click).
+Current version: 1.1.1 for macOS 14 or later on Apple silicon (M1 or newer). Direct download: https://superdock.app/Superdock-1.1.1.dmg (signed with an Apple Developer ID and notarized; opens with a double-click).
 
 ## How it works
 

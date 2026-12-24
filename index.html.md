@@ -67,12 +67,12 @@ Quit Superdock. Apple's Dock comes back with your apps where you left them.
 
 ## Links
 
-- Download: https://superdock.app/Superdock-1.1.0.dmg
+- Download: https://superdock.app/Superdock-1.1.1.dmg
 - Download page: https://superdock.app/download.html
 - Terms: https://superdock.app/terms.html, Refunds: https://superdock.app/refund.html, Privacy: https://superdock.app/privacy.html
 - Contact: hello@superdock.app
 
-Updated 24 December 2026, Superdock 1.1.0.
+Updated 24 December 2026, Superdock 1.1.1.
 
 
 ## Answers and comparisons
