@@ -4,7 +4,7 @@
 
 Key facts:
 
-- Platform: macOS 14 (Sonoma) or later, Apple silicon and Intel. Signed with an Apple Developer ID and notarized.
+- Platform: macOS 14 (Sonoma) or later, on Apple silicon (M1 or newer). It does not run on Intel Macs. Signed with an Apple Developer ID and notarized.
 - Price: free to download and the dock stays free forever. Chrome profile icons are free for 14 days, then $7.99 once (launch price, list $13.99). No subscription, no account, no card for the trial.
 - Licence: one licence covers up to five Macs, all updates included, and a Mac can be removed at any time in Settings or on the manage page.
 - Folder stacks: clicking a folder in the dock opens its contents above it as a grid or list (folders first, then files); Downloads is pinned on first launch if the Dock has no folders.
@@ -41,8 +41,8 @@ all collapse behind a single Chrome icon. Superdock draws its own dock and
 splits them, while Chrome keeps running as one process.
 
 **What is the best Mac Dock alternative for Chrome profiles?**
-Superdock, because it is the only one that gives each profile its own icon
-without launching a second copy of Chrome. The alternatives fall into three
+Superdock, because it gives each profile its own icon without launching a second
+copy of Chrome. The alternatives fall into three
 groups: hover panels such as DockSpark, which keep one Chrome icon and show a
 menu when you point at it; separate-instance tools such as Parall or a
 `--user-data-dir` script, which do produce separate icons but make you sign in
@@ -66,7 +66,7 @@ https://superdock.app/answers/why-chrome-profiles-share-one-dock-icon.html
 Apple's Command-Tab switches applications, not windows, so a second window of
 the same app is a guess. Command-Backtick cycles the current app's windows but
 skips minimised ones. Superdock's switcher shows every window as a picture,
-minimised ones included. It is off until you turn it on, then bound to
+minimised ones included. It is on by default with
 Option-Tab, or Command-Tab if you prefer. AltTab is the established free
 alternative if you only want the switcher.
 
@@ -95,10 +95,38 @@ https://superdock.app/answers/windows-go-under-dock-macos-tahoe.html
 **What does Superdock cost?**
 The dock is free and stays free. Chrome profile icons are $7.99 once after a
 14-day trial, covering up to five Macs with no subscription. For comparison,
-uBar is $30, DockDoor Pro is $20 and AltTab Pro is $9.99, and none of them does
+uBar 5 is $39, DockDoor Pro is $20 and AltTab Pro is $9.99, and none of them does
 per-profile icons.
 
+**How do I stop the Mac Dock moving between screens?**
+Open System Settings, click Desktop & Dock, and turn off "Displays have separate Spaces". The Dock then stays on your main display. It is free and built into macOS, but you lose Split View on your other screens and Stage Manager. If you want a Dock on both screens instead, you need an app.
+https://superdock.app/answers/stop-mac-dock-moving-between-screens.html
+
+**Do I need Chrome Beta to separate work and personal?**
+No. Chrome profiles already keep your work and personal logins, bookmarks and history apart. People install Chrome Beta for one reason: it is a second app, so it gets its own Dock icon. It is free, but you set it up and sign in again from scratch.
+https://superdock.app/answers/chrome-beta-to-separate-work-and-personal-mac.html
+
+**Is it safe to use a Dock replacement on a Mac?**
+Yes, if you pick the app with care. A good one is notarized by Apple, explains each permission it asks for, and puts Apple's Dock back when you quit. It should never ask you to turn off your Mac's security. Check those things before you install any Dock app, mine included.
+https://superdock.app/answers/is-it-safe-to-replace-the-mac-dock.html
+
+**Does Superdock work on Intel Macs?**
+No. It needs a Mac with Apple silicon (M1 or newer) and macOS 14 Sonoma or later.
+
+**Do I have to sign in to Chrome again?**
+No. Superdock uses the Chrome and the profiles you already have. Logins, tabs and
+bookmarks do not change.
+
+**Does Superdock work with Safari, Arc, Edge or Firefox?**
+They show up in the dock with window previews and Option-Tab. A separate icon for
+each profile is for Google Chrome only.
+
+**How do I get Apple's Dock back?**
+Quit Superdock. Apple's Dock comes back with your apps where you left them.
+
 ## Pages
+
+- [Full reference in one file](https://superdock.app/llms-full.txt): every answer and guide on this site as plain text
 
 - [Overview and FAQ](https://superdock.app/index.html.md): what Superdock does, how it differs from separate Chrome instances, price, requirements
 - [Download](https://superdock.app/download.html.md): current version, how to install, the one permission it asks for
@@ -118,11 +146,11 @@ Direct answers to the questions Mac users ask, two sentences first, then the hon
 - [Why does Command-Tab not bring back minimized windows on a Mac?](https://superdock.app/answers/why-cmd-tab-does-not-show-minimized-windows-mac.html)
 - [Why do maximized windows go under the Dock in macOS 26 Tahoe?](https://superdock.app/answers/windows-go-under-dock-macos-tahoe.html)
 
-
 ## Comparisons
 
 Superdock against each other Dock app, using facts from that app's own website, with a "choose them if" section on every page.
 
+- [Superdock next to 10 other Mac dock apps](https://superdock.app/compare/): Apple's Dock, DockDoor, AltTab, DockSpark, Okie Dockie, Parallel Spaces, uBar, Sidebar, DockFix and ExtraDock, with prices
 
 ## Guides
 
@@ -131,7 +159,6 @@ Superdock against each other Dock app, using facts from that app's own website, 
 - [How to show the Dock on every monitor on a Mac](https://superdock.app/blog/dock-on-every-monitor-mac.html)
 - [Mac Dock replacements in 2026: what each one actually changes](https://superdock.app/blog/mac-dock-replacements-2026.html)
 - [Chrome profiles vs separate Chrome instances on Mac: memory, logins and Dock icons](https://superdock.app/blog/chrome-profiles-vs-separate-instances.html)
-
 
 ## Optional
 

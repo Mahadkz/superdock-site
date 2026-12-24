@@ -1,68 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url>
-    <loc>https://superdock.app/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://superdock.app/assets/video/hero-poster.jpg</video:thumbnail_loc>
-      <video:title>Superdock giving each Chrome profile its own Dock icon</video:title>
-      <video:description>Chrome runs every profile in one process, so macOS shows one Dock icon for all of them. Superdock gives each profile its own icon with that profile's avatar, hover previews of only that profile's windows, and clickable space beside the dock for Mission Control or Stage Manager.</video:description>
-      <video:content_loc>https://superdock.app/assets/video/hero.mp4</video:content_loc>
-      <video:duration>35</video:duration>
-      <video:publication_date>2026-09-28</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://superdock.app/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://superdock.app/assets/video/profiles-poster.jpg</video:thumbnail_loc>
-      <video:title>Work, personal and design Chrome profiles as separate Dock icons</video:title>
-      <video:description>Clicking a profile's Dock icon brings that profile's own window forward, and hovering it previews only that profile's windows.</video:description>
-      <video:content_loc>https://superdock.app/assets/video/profiles.mp4</video:content_loc>
-      <video:duration>8</video:duration>
-      <video:publication_date>2026-09-28</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://superdock.app/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://superdock.app/assets/video/switcher-poster.jpg</video:thumbnail_loc>
-      <video:title>The Superdock window switcher showing every open window</video:title>
-      <video:description>Holding Option-Tab to show every open window as a picture, including minimised windows that Command-Tab skips.</video:description>
-      <video:content_loc>https://superdock.app/assets/video/switcher.mp4</video:content_loc>
-      <video:duration>7</video:duration>
-      <video:publication_date>2026-09-28</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://superdock.app/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://superdock.app/assets/video/edges-poster.jpg</video:thumbnail_loc>
-      <video:title>Clicking beside the dock to open Mission Control or Stage Manager</video:title>
-      <video:description>Clicking the wallpaper to the right of the dock opens Mission Control and to the left opens Stage Manager, with no hot corner and no keyboard shortcut.</video:description>
-      <video:content_loc>https://superdock.app/assets/video/edges.mp4</video:content_loc>
-      <video:duration>8</video:duration>
-      <video:publication_date>2026-09-28</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
-  <url>
-    <loc>https://superdock.app/</loc>
-    <video:video>
-      <video:thumbnail_loc>https://superdock.app/assets/video/displays-poster.jpg</video:thumbnail_loc>
-      <video:title>A Superdock dock on each of two displays</video:title>
-      <video:description>A dock on each of two displays, each showing the apps whose windows are open on that screen. Dragging a window across moves its icon to the other dock.</video:description>
-      <video:content_loc>https://superdock.app/assets/video/displays.mp4</video:content_loc>
-      <video:duration>8</video:duration>
-      <video:publication_date>2026-09-28</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:live>no</video:live>
-    </video:video>
-  </url>
+<url>
+  <loc>https://superdock.app/</loc>
+  <video:video>
+    <video:thumbnail_loc>https://superdock.app/assets/video/hero-poster.jpg</video:thumbnail_loc>
+    <video:title>Superdock gives each Chrome profile its own Dock icon</video:title>
+    <video:description>Apple's Dock shows one Chrome icon and opens the wrong profile. Superdock shows one icon for each profile. Then window previews, Option-Tab and folders.</video:description>
+    <video:content_loc>https://superdock.app/assets/video/hero.mp4</video:content_loc>
+    <video:duration>27</video:duration>
+    <video:publication_date>2026-12-24</video:publication_date>
+  </video:video>
+  <video:video>
+    <video:thumbnail_loc>https://superdock.app/assets/video/profiles-poster.jpg</video:thumbnail_loc>
+    <video:title>Hover a Chrome profile's icon to see its windows</video:title>
+    <video:description>Pointing at the Work icon shows a picture of each Work window. One is closed from its preview and the other is opened.</video:description>
+    <video:content_loc>https://superdock.app/assets/video/profiles.mp4</video:content_loc>
+    <video:duration>8</video:duration>
+    <video:publication_date>2026-12-24</video:publication_date>
+  </video:video>
+  <video:video>
+    <video:thumbnail_loc>https://superdock.app/assets/video/switcher-poster.jpg</video:thumbnail_loc>
+    <video:title>Option-Tab shows every open window</video:title>
+    <video:description>Holding Option and tapping Tab moves through your open windows, including minimized ones.</video:description>
+    <video:content_loc>https://superdock.app/assets/video/switcher.mp4</video:content_loc>
+    <video:duration>6</video:duration>
+    <video:publication_date>2026-12-24</video:publication_date>
+  </video:video>
+  <video:video>
+    <video:thumbnail_loc>https://superdock.app/assets/video/edges-poster.jpg</video:thumbnail_loc>
+    <video:title>Click beside the Dock to open Mission Control</video:title>
+    <video:description>Clicking the empty space to the right of the dock opens Mission Control.</video:description>
+    <video:content_loc>https://superdock.app/assets/video/edges.mp4</video:content_loc>
+    <video:duration>6</video:duration>
+    <video:publication_date>2026-12-24</video:publication_date>
+  </video:video>
+  <video:video>
+    <video:thumbnail_loc>https://superdock.app/assets/video/folders-poster.jpg</video:thumbnail_loc>
+    <video:title>Open a folder from the Mac Dock</video:title>
+    <video:description>Clicking Downloads in the Dock shows the files inside, above the Dock.</video:description>
+    <video:content_loc>https://superdock.app/assets/video/folders.mp4</video:content_loc>
+    <video:duration>6</video:duration>
+    <video:publication_date>2026-12-24</video:publication_date>
+  </video:video>
+  <video:video>
+    <video:thumbnail_loc>https://superdock.app/assets/video/displays-poster.jpg</video:thumbnail_loc>
+    <video:title>The Dock on two screens at the same time</video:title>
+    <video:description>Two displays, each with its own dock along the bottom.</video:description>
+    <video:content_loc>https://superdock.app/assets/video/displays.mp4</video:content_loc>
+    <video:duration>7</video:duration>
+    <video:publication_date>2026-12-24</video:publication_date>
+  </video:video>
+</url>
 </urlset>

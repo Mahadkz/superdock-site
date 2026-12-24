@@ -39,11 +39,12 @@ Cost: you are replacing a system component, which is a bigger commitment than a 
 
 ## At a glance
 
-ApproachCostRe-login?Verdict
-Safari profiles and ShortcutsFreeNoBest if you are willing to use Safari
-Separate instancesFreeYes, every accountBest if you need true isolation
-Duplicated Chrome.appFree or paidYes, every accountHard to recommend, updates break
-Dock replacement$7.99 onceNoBest if you want to stay on one Chrome
+| Approach | Cost | Re-login? | Verdict |
+|---|---|---|---|
+| Safari profiles and Shortcuts | Free | No | Best if you are willing to use Safari |
+| Separate instances | Free | Yes, every account | Best if you need true isolation |
+| Duplicated Chrome.app | Free or paid | Yes, every account | Hard to recommend, updates break |
+| Dock replacement | $7.99 once | No | Best if you want to stay on one Chrome |
 
 ## What none of them fix
 

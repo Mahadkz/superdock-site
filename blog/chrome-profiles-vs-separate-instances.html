@@ -22,6 +22,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/mark.png">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-256.png">
+<link rel="alternate" type="text/markdown" href="https://superdock.app/blog/chrome-profiles-vs-separate-instances.html.md">
 </head><body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MPHGSB98"
@@ -33,7 +34,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Superdock</a> / <a href="./">Blog</a></nav>
 <h1>Chrome profiles vs separate Chrome instances on Mac: memory, logins and Dock icons</h1>
 <p class="byline">By Mahad Kazmi, developer of Superdock. Updated 9 October 2026. Applies to Superdock 1.0 on macOS 14 or later.</p>
-<img class="hero" src="img/chrome-profiles-vs-separate-instances-hero.jpg" srcset="img/chrome-profiles-vs-separate-instances-hero-800.jpg 800w, img/chrome-profiles-vs-separate-instances-hero.jpg 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="900" alt="One browser window with three avatars beside three separate browser windows with one avatar each" loading="eager" fetchpriority="high">
+<img class="hero" src="img/chrome-profiles-vs-separate-instances-hero.jpg" srcset="img/chrome-profiles-vs-separate-instances-hero-800.jpg 800w, img/chrome-profiles-vs-separate-instances-hero.jpg 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="900" alt="Three Chrome windows from three profiles, with an icon for each profile in the Dock" loading="eager" fetchpriority="high">
 <p><strong>Short answer:</strong> Chrome profiles share one process and one set of logins and cost almost nothing extra; separate instances give each identity its own Dock icon but multiply memory and force a sign-in per copy. In our measurement, three instances used about 2.8 times the memory of one Chrome running the same three profiles. Most people pick instances for the separate Dock icon. A dock that separates profiles gives you that icon without them.</p>
 <h2>What is a Chrome profile?</h2>
 <p>A profile is a separate set of bookmarks, history, extensions, cookies and Google account inside one running Chrome. Switching profiles opens a new window; all windows share the same process, so memory for the browser engine, extensions and GPU process is paid once. Chrome shows the profile's avatar in the window's top corner, and puts the profile name at the end of the window title.</p>

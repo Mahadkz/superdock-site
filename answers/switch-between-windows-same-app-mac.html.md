@@ -20,7 +20,7 @@ Command-Backtick skips minimized windows entirely, so a window you tucked away i
 
 ## A switcher filtered to one app
 
-- Enable the window switcher in Superdock, in Settings, Behavior.
+- Use the window switcher in Superdock. It is on from the start; the setting is in Settings, Behavior.
 
 - Hold Option and press Tab for every window, or Option and backtick to cycle within the frontmost app only.
 
